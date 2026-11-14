@@ -11,6 +11,11 @@ cask "meetingringer" do
   desc "Incoming-call style alarms for calendar meetings"
   homepage "https://meetingringer.com"
 
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
   depends_on macos: ">= :catalina"
 
   app "Meeting Ringer.app"
