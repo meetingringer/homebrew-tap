@@ -1,9 +1,9 @@
 cask "meetingringer" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.30"
-  sha256 arm:   "fa86da11142e2b34813610ea027aaeb9330c5253e70667947dd0ddd057d0d432",
-         intel: "a543a6b75e08866cc84f1def88a1508e52860d53bc10fe479b2a15568e90ee6d"
+  version "0.1.31"
+  sha256 arm:   "ca5e1c8e34968571f8febfef1af29f1e42293a158cc96078c966a2fa8f0c4565",
+         intel: "78cdcdabfe1eeea47fa565ea591f10a347dbbce5b7b8d3ab09dc5da08b13f061"
 
   url "https://github.com/meetingringer/meetingringer/releases/download/v#{version}/Meeting.Ringer_#{version}_#{arch}.dmg",
       verified: "github.com/meetingringer/meetingringer/"
